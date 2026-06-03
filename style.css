@@ -1,1 +1,103 @@
+/* ==========================================================================
+   1. CENTRAL DE VARIÁVEIS (:root) - Paleta AgroTech & Sustentabilidade
+   ========================================================================== */
+:root {
+    /* Cores Principais (Alto Contraste e Identidade) */
+    --cor-primaria: #1b4d3e;       /* Verde Escuro Florestal (Identidade Agro/Confiança) */
+    --cor-secundaria: #2ecc71;     /* Verde Folha Vivo (Destaques e Elementos Positivos) */
+    --cor-alerta: #f39c12;         /* Amarelo/Laranja Alerta (Para avisos de pragas e erros) */
+    
+    /* Cores de Fundo e Texto (Conforto Visual e Legibilidade) */
+    --cor-fundo-página: #f4f7f6;   /* Cinza Claro Ecológico (Evita o cansaço visual do branco puro) */
+    --cor-fundo-card: #ffffff;     /* Branco Puro para blocos de conteúdo */
+    --cor-texto-escuro: #2c3e50;   /* Grafite Escuro (Contraste ideal para leitura de textos) */
+    --cor-texto-claro: #ffffff;    /* Texto branco para fundos escuros */
+    
+    /* Configurações de Design (Consistência de Layout) */
+    --borda-raio: 8px;
+    --transicao: all 0.3s ease;
+}
 
+/* ==========================================================================
+   2. RESET GLOBAL - Consistência entre Navegadores
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Garante que padding e border não quebrem o tamanho dos elementos */
+}
+
+/* ==========================================================================
+   3. ESTILIZAÇÃO DA ESTRUTURA E TIPOGRAFIA
+   ========================================================================== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--cor-fundo-página);
+    color: var(--cor-texto-escuro);
+    line-height: 1.6; /* Espaçamento entre linhas ideal para leitura confortável */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Cabeçalho */
+header {
+    background-color: var(--cor-primaria);
+    color: var(--cor-texto-claro);
+    padding: 2.5rem 1.5rem;
+    text-align: center;
+    border-bottom: 4px solid var(--cor-secundaria);
+}
+
+header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+    letter-spacing: 1px;
+}
+
+header p {
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+/* Área de Conteúdo Centralizado */
+main {
+    flex: 1;
+    max-width: 800px;
+    width: 100%;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+}
+
+/* Seções tratadas como "Cards" Visuais */
+section {
+    background-color: var(--cor-fundo-card);
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: var(--borda-raio);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); /* Sombra leve para dar profundidade */
+}
+
+h2 {
+    color: var(--cor-primaria);
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+    border-left: 5px solid var(--cor-secundaria);
+    padding-left: 10px;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+/* ==========================================================================
+   4. FORMULÁRIOS E ELEMENTOS INTERATIVOS (UX)
+   ========================================================================== */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem; /* Espaçamento confortável entre os campos */
+}
+
+label {
+    font-weight: 60
