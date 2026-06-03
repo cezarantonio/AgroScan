@@ -1,1 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIP Digital - Assistente de Diagnóstico de Pragas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+    <header>
+        <h1>MIP Digital</h1>
+        <p>Manejo Integrado de Pragas • Tecnologia para o Futuro Sustentável</p>
+    </header>
+
+    <main>
+        <section id="introducao">
+            <h2>Diagnóstico Ágil e Sustentável</h2>
+            <p>
+                Identifique pragas e doenças na sua lavoura respondendo à triagem abaixo. 
+                Evite gastos desnecessários, proteja o meio ambiente e garanta o equilíbrio da produção.
+            </p>
+        </section>
+
+        <section id="ferramenta-diagnostico">
+            <h2>Ferramenta de Triagem Visual</h2>
+            <p>Selecione as características observadas na planta para obter um diagnóstico provável:</p>
+            
+            <form id="formulario-mip">
+                <label for="cultura">Cultura Afetada:</label>
+                <select id="cultura" required>
+                    <option value="">-- Selecione a cultura --</option>
+                    <option value="soja">Soja</option>
+                    <option value="milho">Milho</option>
+                    <option value="outra">Outras Culturas</option>
+                </select>
+
+                <label for="sintoma">Sintoma ou Sinal Visual Principal:</label>
+                <select id="sintoma" required>
+                    <option value="">-- O que você está vendo? --</option>
+                    <option value="manchas-castanhas">Manchas castanhas/pontos pretos nas folhas</option>
+                    <option value="folhas-comidas">Folhas roídas ou desfolha visível</option>
+                    <option value="planta-invasora">Planta invasora de difícil controle no talhão</option>
+                </select>
+
+                <label for="area">Tamanho da área afetada (em hectares):</label>
+                <input type="number" id="area" placeholder="Ex: 5" min="0" step="0.1" required>
+
+                <button type="submit" id="btn-analisar">Analisar Sintomas</button>
+            </form>
+        </section>
+
+        <section id="painel-resultado" aria-live="polite">
+            </section>
+    </main>
+
+    <footer>
+        <p>Projeto Autoral desenvolvido para o Concurso Agrinho 2026</p>
+        <p>Fontes de pesquisa: Conteúdos técnicos e científicos do Sistema FAEP/SENAR-PR</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
